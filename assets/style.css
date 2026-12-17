@@ -92,6 +92,7 @@ h1, h2, h3 { margin: 0; font-stretch: 112%; letter-spacing: -.02em; text-wrap: b
 /* Page appli */
 .app-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: clamp(48px, 8vw, 96px) 0; }
 .app-hero .lead { margin: 20px 0 30px; }
+.app-hero .btns { align-items: center; }
 .app-hero .display { font-size: clamp(40px, 5.2vw, 66px); }
 .levels + .values { padding-top: 0; }
 .soon { display: inline-flex; align-items: center; gap: 10px; background: #EEF1F8; color: var(--blue); font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 999px; }
