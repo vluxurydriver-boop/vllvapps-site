@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Final Guide · L’histoire d’avant, et de quoi préparer la suite</title>
+  <meta name="description" content="Final Guide est une appli de fans pour préparer Final Fantasy VII Revelation : l’histoire des deux jeux d’avant, les bonus de vos sauvegardes, les éditions comparées. Non officielle.">
+  <meta name="theme-color" content="#FBFAF7">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Archivo-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="canonical" href="https://vllvapps.fr/final-guide.html">
+  <meta property="og:title" content="Final Guide · L’histoire d’avant, et de quoi préparer la suite">
+  <meta property="og:description" content="Final Guide est une appli de fans pour préparer Final Fantasy VII Revelation : l’histoire des deux jeux d’avant, les bonus de vos sauvegardes, les éditions comparées. Non officielle.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vllvapps.fr/final-guide.html">
+  <meta property="og:site_name" content="VLLV Apps">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://vllvapps.fr/assets/img/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Mesure des visites : Umami (stats.vllvapps.fr), sans cookie -->
+  <script defer src="https://stats.vllvapps.fr/vl.js" data-website-id="caae78c7-eb79-4ae1-89d9-036764a21d65" data-domains="vllvapps.fr"></script>
+  <!-- Mesure des visites : PostHog (cloud UE), sans cookie -->
+  <script defer src="/mesure.js"></script>
+
+  <style>
+    .fg-hero { position: relative; overflow: hidden; background: #1E110A; color: #FFF1D2; isolation: isolate; }
+    .fg-hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url(assets/img/final-guide-table.webp) 100% 50% / cover; }
+    .fg-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(30, 17, 10, .82) 0%, rgba(30, 17, 10, .55) 38%, transparent 62%); }
+    .fg-hero .wrap { display: flex; align-items: center; min-height: clamp(520px, 49vw, 700px); padding-block: 64px; }
+    .fg-hero .display { font-size: clamp(38px, 4.9vw, 62px); max-width: 560px; }
+    .fg-hero .lead { color: #EBD7B4; margin: 20px 0 30px; max-width: 480px; }
+    .fg-hero .eyebrow { color: #F0C264; }
+    .fg-hero .soon { background: #E9B95A; color: #1E110A; }
+    .fg-shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; padding-block: clamp(48px, 7vw, 88px); }
+    .fg-shots figure { margin: 0; text-align: center; }
+    .fg-shots .phone { width: 100%; max-width: 250px; margin: 0 auto 18px; }
+    .fg-shots figcaption b { display: block; font-size: 19px; font-stretch: 112%; }
+    .fg-shots figcaption { color: var(--muted); font-size: 16px; text-wrap: balance; }
+    .fg-shots figcaption b { color: var(--ink); }
+    @media (max-width: 860px) {
+      .fg-hero .wrap { min-height: 640px; align-items: flex-end; padding-bottom: 44px; }
+      .fg-hero::before { background-position: 72% 0; background-size: auto 62%; background-repeat: no-repeat; }
+      .fg-hero::after { background: linear-gradient(180deg, transparent 22%, #1E110A 60%); }
+      .fg-shots { grid-template-columns: repeat(4, 74%); overflow-x: auto; scroll-snap-type: x mandatory; justify-content: start; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+      .fg-shots figure { scroll-snap-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="VLLV Apps, accueil"><span class="brand-mark" aria-hidden="true"><span></span></span>VLLV Apps</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="hide-sm" href="occazclair.html">VisitOccaz</a>
+        <a href="final-guide.html" aria-current="page">Final Guide</a>
+        <a href="assistance.html">Assistance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="fg-hero"><div class="wrap"><div>
+        <p class="eyebrow">Une appli VLLV Apps</p>
+        <h1 class="display reveal">Toute l’histoire, avant la suite.</h1>
+        <p class="lead reveal">Final Guide raconte les deux jeux d’avant, puis vous prépare à la sortie de Final Fantasy VII Revelation. Une appli de fans, non officielle.</p>
+        <div class="btns"><span class="soon">Bientôt sur Android</span></div>
+    </div></div></section>
+    <div class="wrap">
+    <section class="fg-shots" aria-label="L’appli en images">
+      <figure class="reveal"><div class="phone"><img src="assets/img/final-guide-histoire.webp" alt="" width="390" height="844"></div><figcaption><b>L’histoire d’avant</b>33 pages courtes, chapitre par chapitre</figcaption></figure>
+      <figure class="reveal"><div class="phone"><img src="assets/img/final-guide-chapitre.webp" alt="" width="390" height="844"></div><figcaption><b>Un mot vous échappe ?</b>Touchez-le, il s’explique</figcaption></figure>
+      <figure class="reveal"><div class="phone"><img src="assets/img/final-guide-preparer.webp" alt="" width="390" height="844"></div><figcaption><b>Bonus de sauvegarde</b>Voyez ce que les vôtres rapportent</figcaption></figure>
+      <figure class="reveal"><div class="phone"><img src="assets/img/final-guide-accueil.webp" alt="" width="390" height="844"></div><figcaption><b>Prêt pour le jour J</b>La liste à cocher avant la sortie</figcaption></figure>
+    </section>
+    <section class="values" aria-label="Points forts" style="padding-top:0">
+      <article class="value reveal"><h3>Rien ne gâche la suite</h3><p>Dites quels jeux vous avez finis : le reste demeure caché, jusqu’à ce que vous le demandiez.</p></article>
+      <article class="value reveal"><h3>Des faits vérifiés</h3><p>L’histoire est vérifiée sur au moins deux sites. Ni fuite ni rumeur.</p></article>
+      <article class="value reveal"><h3>Vos coches chez vous</h3><p>Aucun compte. Ce que vous cochez est enregistré sur votre téléphone, VLLV Apps ne le reçoit pas.</p></article>
+      <article class="value reveal"><h3>Jamais coupé</h3><p>Aucune publicité pendant la lecture d’un chapitre.</p></article>
+      <article class="value reveal"><h3>Français et anglais</h3><p>L’appli suit la langue du téléphone. La langue se change dans les réglages.</p></article>
+      <article class="value reveal"><h3>Nos propres dessins</h3><p>La table, le coffre, les livres : des décors en 3D faits par nous.</p></article>
+    </section>
+    <p class="note" style="padding-bottom:clamp(48px,7vw,88px)">Final Guide est une appli de fans non officielle, sans lien avec Square Enix. Final Fantasy est une marque de Square Enix.</p>
+  </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> VLLV Apps</span>
+      <nav aria-label="Informations">
+        <a href="final-guide-confidentialite.html">Confidentialité</a>
+        <a href="assistance.html">Assistance</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

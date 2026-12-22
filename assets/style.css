@@ -59,6 +59,9 @@ h1, h2, h3 { margin: 0; font-stretch: 112%; letter-spacing: -.02em; text-wrap: b
 .feature { position: relative; display: grid; grid-template-columns: 1.05fr 1fr; background: var(--blue); color: #fff; border-radius: var(--radius); overflow: hidden; min-height: 520px; isolation: isolate; }
 .feature::before { content: ""; position: absolute; right: -120px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(217, 178, 76, .30), transparent 62%); z-index: -1; }
 .feature-text { padding: clamp(32px, 5vw, 64px); align-self: center; }
+.feature.noyer { background: #2A170C; }
+.feature.noyer p:not(.eyebrow) { color: #EBD7B4; }
+section:has(> .feature) + section:has(> .feature) { margin-top: 24px; }
 .eyebrow { color: var(--mustard); font-weight: 700; font-size: 15px; }
 .feature h2 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.04; font-weight: 800; margin: 10px 0 16px; }
 .feature p { color: var(--blue-ink); font-size: 18px; margin: 0 0 28px; max-width: 460px; }
