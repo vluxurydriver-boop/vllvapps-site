@@ -1,0 +1,10 @@
+# Contrôles automatiques de git (lefthook). Ne jamais contourner avec --no-verify : corriger ce qui est signalé.
+pre-commit:
+  jobs:
+    - name: liens, images, plan du site
+      run: node --test .controles/site.test.cjs
+pre-push:
+  jobs:
+    # GitHub ne voit que les commits : tout doit être commité avant l'envoi.
+    - name: rien d'oublié
+      run: test -z "$(git status --porcelain)" || { echo "À commiter avant d'envoyer :"; git status --short; exit 1; }
